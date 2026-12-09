@@ -1,0 +1,4 @@
+.venv/
+llm_sdk/llm_sdk/pyproject.toml:Zone.Identifier
+llm_sdk/llm_sdk/uv.lock:Zone.Identifier
+llm_sdk/llm_sdk/llm_sdk/__init__.py:Zone.Identifier
